@@ -1,0 +1,98 @@
+.novbar-btn {
+    width: 139px;
+    height: 52px;
+    transition: 0.5s;
+    border: 1px solid white;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.novbar-btn a {
+    color: white;
+    width: 100%;
+    font-size: 17px;
+}
+
+.novbar-btn:hover {
+    background-color: var(--blue);
+    border: none;
+    border-radius: 10px;
+}
+
+
+/* about */
+
+.info-btn {
+    background-color: transparent;
+    cursor: pointer;
+    border: 1px solid white;
+    transition: 0.5s;
+    font-size: 17px;
+    max-width: 174px;
+    width: 100%;
+    height: 65px;
+}
+
+.info-btn a{
+    color: white;
+}
+.info-btn:hover{
+    background-color: var(--blue);
+    border: none;
+    border-radius: 10px;
+}
+
+
+.gallery-link {
+    display: inline-block;
+    color: white;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s;
+    width: 159px;
+    height: 52px;
+}
+
+.gallery-link:hover {
+    background-color: var(--blue);
+    border: none;
+    border-radius: 10px;
+}
+.parents-link{
+    display: inline-block;
+    color: white;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 176px;
+    width: 100%;
+    height: 52px;
+}
+.parents-link:hover{
+    background-color: var(--blue);
+    border: none;
+    border-radius: 10px;
+}
+
+.fonts-link{
+    display: inline-block;
+    color: white;
+    border: 1px solid white;
+    transition: 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 232px;
+    width: 100%;
+    height: 52px;
+    margin-top: 37px;
+    margin-left: 84px;
+}
+.fonts-link:hover{
+    background-color: var(--blue);
+    border: none;
+    border-radius: 10px;
+}

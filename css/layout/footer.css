@@ -1,0 +1,55 @@
+#footer {
+    background-color: var(--bg);
+    padding-top: 107px;
+    padding-bottom: 107px;
+}
+
+.footer-menus {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    font-size: 18px;
+}
+
+.footer-menus :nth-child(2) {
+    padding-top: 40px;
+}
+
+.footer-menus :first-child {
+    font-size: 20px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.footer-content-menus {
+    display: flex;
+    align-items: center;
+    gap: 97px;
+}
+
+.footer-contact{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer-contact-logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-top: 34.48px;
+}
+
+.footer-contact-info {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.footer-contact-info p {
+    color: white;
+}
